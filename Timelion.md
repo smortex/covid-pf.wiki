@@ -36,3 +36,9 @@
 ```
 .es(index=covid,metric=avg:vaccinated_count).points().label("1e dose reçue, en attente de la seconde").subtract(.es(index=covid,metric=avg:revaccinated_count)).title("Vaccinations en cours")
 ```
+
+## Population vaccinée
+
+```
+.es(index=covid,metric=avg:revaccinated_count).divide(290918).multiply(100).points().label("Pourcentage de la population vaccinée")
+```
